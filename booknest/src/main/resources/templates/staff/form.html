@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html th:replace="layout :: layout('Staff Form', ~{::body})" xmlns:th="http://www.thymeleaf.org" lang="en">
+<body>
+
+<main class="container py-5">
+  <div class="card shadow-lg border-0" style="background: rgba(255,255,255,0.92); border-radius: 12px;">
+    <div class="card-body">
+
+      <h2 class="fw-bold mb-4" th:text="${staff.id == null} ? 'Add Staff Member' : 'Edit Staff Member'"></h2>
+
+      <form th:action="@{/staff}" th:object="${staff}" method="post">
+        <input type="hidden" th:field="*{id}" />
+
+        <!-- Name -->
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" th:field="*{name}" id="name" class="form-control" required />
+          <div th:if="${#fields.hasErrors('name')}" th:errors="*{name}" class="text-danger"></div>
+        </div>
+
+        <!-- Role -->
+        <div class="mb-3">
+          <label for="role" class="form-label">Role</label>
+          <input type="text" th:field="*{role}" id="role" class="form-control" required />
+          <div th:if="${#fields.hasErrors('role')}" th:errors="*{role}" class="text-danger"></div>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" th:field="*{email}" id="email" class="form-control" required />
+          <div th:if="${#fields.hasErrors('email')}" th:errors="*{email}" class="text-danger"></div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="d-flex justify-content-end">
+          <a th:href="@{/staff}" class="btn btn-secondary me-2">Cancel</a>
+          <button type="submit" class="btn btn-primary">Save</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+</main>
+
+</body>
+</html>

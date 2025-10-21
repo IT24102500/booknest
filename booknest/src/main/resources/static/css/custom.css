@@ -1,0 +1,121 @@
+/* ====== GLOBAL BACKGROUND ====== */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;}
+
+body {
+    background: url('../img/b1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);  /* Adjust darkness here */
+    z-index: -1;
+}
+
+.container, .card, footer, nav {
+    background-color: transparent !important;
+}
+
+
+/* ====== NAVBAR ====== */
+.navbar {
+    background-color: #ffffff; /* Clean white */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #1f4e79 !important; /* Navy */
+}
+
+.nav-link {
+    color: #1f4e79 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #163a59 !important;
+}
+
+/* ====== MAIN CONTAINER TRANSLUCENT WRAPPER ====== */
+.container {
+    background: rgba(255, 255, 255, 0.9); /* Clear + frosted */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* ====== CARD STYLING ====== */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    background: rgba(255, 255, 255, 0.95);
+    padding: 15px;
+}
+
+.card-title {
+    color: #1f4e79;
+    font-weight: 600;
+}
+
+/* ====== BUTTONS ====== */
+.btn-primary {
+    background-color: #1f4e79;
+    border: none;
+}
+.btn-primary:hover {
+    background-color: #163a59;
+}
+
+/* ====== TABLES ====== */
+thead {
+    background-color: #1f4e79;
+    color: white;
+}
+
+tbody tr:hover {
+    background-color: #eef5ff;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    margin-top: auto;
+}
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* Center content vertically */
+}
+.overlay {
+    background: rgba(0, 0, 0, 0.6);  /* Increase darkness slightly */
+    width: 100%;
+    height: 100%;
+}
+
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+html, body {
+    overflow: hidden;
+}
+
+
+
